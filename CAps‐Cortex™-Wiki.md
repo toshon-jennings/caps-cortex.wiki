@@ -1,1 +1,1 @@
-## For the moment, the CAps-Cortex Wiki lives inside the [CAps Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki).
+## For the moment, the CAps-Cortex™ Wiki lives inside the [CAps™ Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki).
