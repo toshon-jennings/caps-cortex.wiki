@@ -11,9 +11,9 @@
 - 📨 [[Contact]]
 - 📄 [[License & Attribution]]
 
-### 🧠 Learning
+### Claude
 
-- 🎓 [[First-Time Setup]]
+- 🎓 [[Creating Cross-Platform Executables Guide]]
 - ⌨️ [[CAps™ Keyboard Shortcuts]]
 - 🧠 [[Glossary / Concepts]]
 
