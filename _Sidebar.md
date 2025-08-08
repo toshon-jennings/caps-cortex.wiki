@@ -13,7 +13,7 @@
 
 ### Claude
 
-- 🎓 [[Creating Cross-Platform Executables Guide]]
+- [[Creating Cross-Platform Executables Guide]]
 - ⌨️ [[CAps™ Keyboard Shortcuts]]
 - 🧠 [[Glossary / Concepts]]
 
