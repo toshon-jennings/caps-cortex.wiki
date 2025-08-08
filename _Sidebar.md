@@ -14,8 +14,7 @@
 ### Claude
 
 - [[Creating Cross-Platform Executables Guide]]
-- ⌨️ [[CAps™ Keyboard Shortcuts]]
-- 🧠 [[Glossary / Concepts]]
+- [[Build Scripts and Configuration Files]]
 
 ### 🛠️ Stewardship
 
