@@ -1,4 +1,5 @@
-```# Build configuration and scripts for SysAudit`
+<pre><code>
+# Build configuration and scripts for SysAudit`
 
 `# 1. PyInstaller Spec File (sysaudit.spec)`
 `# Save this as sysaudit.spec`
@@ -332,4 +333,5 @@
 `print("1. **sysaudit.spec** - PyInstaller configuration")`
 `print("2. **build_windows.bat** - Windows batch script")`
 `print("3. **build_unix.sh** - Linux/Mac shell script") `
-`print("4. **build.py** - Cross-platform Python script")```
+`print("4. **build.py** - Cross-platform Python script")
+<code><pre>
